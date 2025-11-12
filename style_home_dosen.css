@@ -1,0 +1,369 @@
+/* 1. Reset & Pengaturan Dasar */
+:root {
+  --theme-primary: #003366;
+  --theme-light: #e6f0ff;
+  --theme-secondary: #0055a4;
+  --body-bg: #f4f7f9; /* Latar belakang lebih cerah */
+  --card-bg: #ffffff;
+  --text-primary: #222;
+  --text-secondary: #555;
+  --border-color: #e9eef2;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", sans-serif;
+  background-color: var(--body-bg);
+  color: var(--text-primary);
+  line-height: 1.5;
+  /* Font base 14px */
+  font-size: 14px;
+}
+
+.container {
+  max-width: 1300px; /* Lebih lebar untuk 5 kolom */
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* 2. Judul Halaman */
+.page-header {
+  text-align: center;
+  margin: 2.5rem 0 2rem 0; /* Margin atas kembali normal */
+}
+.page-header h1 {
+  /* Font responsif (clamp) */
+  font-size: clamp(1.8rem, 4vw, 2.2rem);
+  font-weight: 700;
+  color: var(--theme-primary);
+}
+.page-header p {
+  font-size: 1.1rem; /* Sedikit lebih besar */
+  color: var(--text-secondary);
+}
+
+/* 3. Toolbar (Filter + View Toggles) */
+.dosen-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap; /* Bungkus jika tidak muat */
+}
+
+/* 3.1. Filter (Desain Baru) */
+.dosen-filters {
+  flex-grow: 1;
+  display: grid;
+  /* Kolom 1 untuk search, 2 & 3 untuk dropdown */
+  grid-template-columns: 2fr 1fr 1fr;
+  gap: 0.75rem;
+}
+
+/* Style umum untuk input & select */
+.filter-search input,
+.filter-dropdowns select {
+  width: 100%;
+  height: 42px; /* Tinggi standar */
+  font-size: 0.9rem;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  border: 1px solid var(--border-color);
+  background-color: var(--card-bg);
+  border-radius: 6px;
+  padding: 0 1rem;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.filter-search input:focus,
+.filter-dropdowns select:focus {
+  outline: none;
+  border-color: var(--theme-secondary);
+  box-shadow: 0 0 0 3px rgba(0, 85, 164, 0.1);
+}
+
+/* Style khusus Search Bar */
+.filter-search {
+  position: relative;
+}
+.filter-search i {
+  position: absolute;
+  left: 1rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #aaa;
+  font-size: 0.9rem;
+}
+.filter-search input {
+  padding-left: 2.5rem; /* Ruang untuk ikon */
+}
+
+/* Style khusus Dropdown */
+.filter-dropdowns {
+  display: contents; /* Mengikuti grid parent */
+}
+.filter-dropdowns select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%23666'%3E%3Cpath fill-rule='evenodd' d='M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z' clip-rule='evenodd' /%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 1.2em;
+  padding-right: 2.5rem;
+}
+
+/* 3.2. View Toggles */
+.view-toggles {
+  display: flex;
+  background: var(--card-bg);
+  padding: 0.5rem;
+  border-radius: 6px;
+  gap: 0.25rem;
+  border: 1px solid var(--border-color);
+}
+.view-toggles button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0.25rem 0.75rem;
+  font-size: 1rem;
+  color: #888;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+.view-toggles button.active,
+.view-toggles button:hover {
+  background-color: var(--theme-light);
+  color: var(--theme-primary);
+}
+
+/* 4. Grid System (DEFAULT GRID VIEW) */
+.dosen-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.25rem; /* Ruang antar kartu */
+}
+
+/* Card Styles */
+.dosen-card {
+  background-color: var(--card-bg);
+  border-radius: 8px; /* Tepi lebih bulat */
+  /* Shadow modern */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  text-decoration: none;
+  color: var(--text-primary);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+.dosen-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+}
+
+/* FOTO PERSEGI (1:1) */
+.dosen-card-img-wrapper {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background-color: #eee;
+}
+.dosen-card-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.dosen-card-info {
+  padding: 1rem;
+  flex-grow: 1;
+  display: flex;
+  flex-direction: column;
+}
+.dosen-card-nama {
+  font-size: 1rem; /* 14px */
+  font-weight: 700;
+  color: var(--theme-primary);
+  margin-bottom: 0.25rem;
+}
+.dosen-card-jabatan {
+  font-size: 0.9rem; /* 12.6px */
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 0.25rem;
+}
+.dosen-card-prodi {
+  font-size: 0.85rem; /* 11.9px */
+  color: #777;
+  margin-bottom: 0.75rem;
+}
+.dosen-card-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+  margin-top: auto; /* Dorong tag ke bawah info */
+}
+.dosen-card-tags .tag {
+  background-color: var(--theme-light); /* Warna tema */
+  color: var(--theme-primary);
+  font-size: 0.75rem; /* 10.5px */
+  font-weight: 600;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.dosen-card-link {
+  padding: 0.75rem 1rem;
+  background-color: #fafafa;
+  border-top: 1px solid var(--border-color);
+  text-align: center;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--theme-secondary);
+  transition: background-color 0.2s;
+}
+.dosen-card-link i {
+  margin-left: 0.25rem;
+  transition: transform 0.2s;
+}
+.dosen-card:hover .dosen-card-link {
+  background-color: var(--theme-light);
+  color: var(--theme-primary);
+}
+.dosen-card:hover .dosen-card-link i {
+  transform: translateX(3px);
+}
+
+/* 5. MODE LIST VIEW */
+.dosen-grid.list-view {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.dosen-grid.list-view .dosen-card {
+  flex-direction: row;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+.dosen-grid.list-view .dosen-card:hover {
+  transform: none;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.dosen-grid.list-view .dosen-card-img-wrapper {
+  width: 60px;
+  height: 60px; /* Foto square kecil */
+  aspect-ratio: 1 / 1;
+  flex-shrink: 0;
+  border-radius: 6px;
+  margin: 0.75rem;
+}
+.dosen-grid.list-view .dosen-card-info {
+  padding: 0;
+  flex-grow: 1;
+  display: grid;
+  /* (Nama+Prodi) | Jabatan */
+  grid-template-columns: 2fr 1fr;
+  align-items: center;
+  gap: 1rem;
+}
+.dosen-grid.list-view .dosen-card-nama {
+  font-size: 1rem;
+}
+.dosen-grid.list-view .dosen-card-prodi {
+  margin-bottom: 0;
+}
+.dosen-grid.list-view .dosen-card-tags {
+  display: none;
+}
+.dosen-grid.list-view .dosen-card-link {
+  background: none;
+  border: none;
+  margin-left: auto; /* Dorong ke kanan */
+  padding: 0 1.5rem;
+}
+
+/* Pesan No Results */
+.no-results-message {
+  display: none;
+  text-align: center;
+  padding: 3rem;
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  grid-column: 1 / -1; /* Span full width */
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  border: 1px dashed var(--border-color);
+}
+
+/* 6. Responsif */
+@media (max-width: 1200px) {
+  /* 4 Kolom di tablet */
+  .dosen-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  /* 3 Kolom di tablet kecil */
+  .dosen-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .dosen-filters {
+    grid-template-columns: 1fr;
+  } /* Filter stack */
+  .filter-dropdowns {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+  .dosen-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  .view-toggles {
+    justify-content: center;
+  }
+
+  /* 2 Kolom di Mobile (Request) */
+  .dosen-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+
+  /* Font mobile di card */
+  .dosen-card-nama {
+    font-size: 0.9rem;
+  }
+  .dosen-card-jabatan {
+    font-size: 0.8rem;
+  }
+  .dosen-card-prodi {
+    font-size: 0.75rem;
+  }
+  .dosen-card-info {
+    padding: 0.75rem;
+  }
+
+  /* List view mobile */
+  .dosen-grid.list-view .dosen-card-info {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+    padding: 0.5rem 0;
+  }
+  .dosen-grid.list-view .dosen-card-jabatan {
+    display: none;
+  }
+  .dosen-grid.list-view .dosen-card-link {
+    padding: 0 1rem;
+  }
+}

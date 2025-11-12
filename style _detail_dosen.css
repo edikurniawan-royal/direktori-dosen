@@ -1,0 +1,758 @@
+/* 1. Reset & Pengaturan Dasar */
+:root {
+  /* Skema Warna Universitas Royal (Biru) */
+  --theme-primary: #003366; /* Biru Tua Royal */
+  --theme-light: #e6f0ff; /* Biru Sangat Muda (untuk tag/header) */
+  --theme-secondary: #0055a4; /* Biru Aksen */
+
+  --sidebar-bg: #f8f9fa; /* Latar belakang sidebar */
+  --body-bg: #f0f2f5; /* Latar belakang body */
+  --card-bg: #ffffff;
+  --text-primary: #333;
+  --text-secondary: #555;
+  --border-color: #e5e7eb; /* Abu-abu muda untuk border */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: var(--body-bg);
+  color: var(--text-primary);
+  line-height: 1.5;
+  font-size: 15px;
+}
+
+/* 2. Utilitas & Kontainer */
+.container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1.5rem;
+}
+
+.card {
+  background-color: var(--card-bg);
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  margin-bottom: 1.5rem; /* Jarak antar kartu */
+}
+
+/* 3. Header Profil (Tata Letak Baru) */
+.profile-header-card {
+  display: flex;
+  align-items: center;
+  padding: 1.5rem;
+  gap: 1.5rem;
+}
+
+.profile-photo {
+  width: 120px; /* Ukuran foto disesuaikan */
+  height: 120px;
+  border-radius: 50%;
+  border: 4px solid #eee;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.profile-info {
+  flex-grow: 1;
+}
+.profile-info h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #111;
+}
+.profile-info .title {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+}
+.profile-info .affiliation {
+  font-size: 1rem;
+  color: var(--theme-primary);
+  font-weight: 600;
+}
+.profile-info .location {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.profile-actions {
+  display: flex;
+  gap: 0.75rem;
+  margin-left: auto; /* Dorong ke kanan */
+  flex-shrink: 0;
+}
+
+.btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: 20px; /* Rounded pill */
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9rem;
+}
+.btn-primary {
+  background-color: var(--theme-primary);
+  color: white;
+}
+.btn-primary:hover {
+  background-color: var(--theme-secondary);
+}
+.btn-secondary {
+  background-color: #e4e6eb;
+  color: #333;
+}
+.btn-secondary:hover {
+  background-color: #d8dde1;
+}
+
+/* 4. Tautan Akademik (Tata Letak Baru) */
+.academic-links-card {
+  display: flex;
+  justify-content: space-around; /* Sebar rata */
+  align-items: center;
+  padding: 1rem;
+  flex-wrap: wrap; /* Responsif */
+}
+
+.academic-link-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--theme-primary);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 0.75rem 1rem; /* Beri area klik */
+  border-radius: 8px;
+  transition: background-color 0.3s ease;
+}
+.academic-link-item:hover {
+  background-color: var(--theme-light);
+}
+.academic-link-item i {
+  font-size: 1.2rem;
+}
+
+/* Ikon Sinta/Scopus */
+.academic-link-item .sinta-icon {
+  background-color: #2ecc71;
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem;
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.academic-link-item .scopus-icon {
+  background-color: #e67e22;
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem;
+  width: 22px;
+  height: 22px;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+/* 5. Tata Letak Grid Konten Utama */
+.content-layout-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr; /* Kolom kiri 2/3, kanan 1/3 */
+  gap: 1.5rem;
+}
+
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem; /* Jarak antar kartu di kolom kiri */
+}
+
+.sidebar-right {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem; /* Jarak antar kartu di kolom kanan */
+  height: fit-content;
+}
+
+/* 6. Styling Kartu Konten */
+.card-header {
+  padding: 1.25rem 1.25rem 0 1.25rem; /* Padding untuk judul */
+}
+.card-title {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--theme-primary);
+  border-bottom: 2px solid var(--theme-primary);
+  padding-bottom: 0.5rem;
+  margin-bottom: 0; /* Dihapus karena card-body akan memberi padding */
+}
+.card-body {
+  padding: 1.25rem;
+}
+/* Untuk kartu 'Tentang' */
+.card-body p {
+  color: var(--text-secondary);
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+.card-body p:last-child {
+  margin-bottom: 0;
+}
+
+/* 7. Sistem Tab */
+.tab-nav {
+  display: flex;
+  border-bottom: 1px solid var(--border-color);
+  overflow-x: auto; /* Agar tab bisa di-scroll di mobile */
+}
+.tab-button {
+  padding: 1rem 1.5rem;
+  border: none;
+  background: none;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+  border-bottom: 3px solid transparent;
+  transition: all 0.3s ease;
+  font-family: "Plus Jakarta Sans", sans-serif;
+  white-space: nowrap; /* Mencegah tab terpotong */
+}
+.tab-button.active {
+  border-bottom-color: var(--theme-primary);
+  color: var(--theme-primary);
+}
+.tab-button:hover {
+  background-color: #f9f9f9;
+}
+
+.tab-content-container {
+  padding: 1.5rem; /* Padding untuk semua panel */
+}
+.tab-pane {
+  display: none; /* Sembunyi secara default */
+  animation: fadeIn 0.5s ease;
+}
+.tab-pane.active {
+  display: block; /* Tampil saat aktif */
+}
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+/* 8. Styling Daftar (di dalam Tab dan Sidebar) */
+.list-item {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+.list-item:last-child {
+  margin-bottom: 0;
+}
+.list-item-icon {
+  font-size: 1.25rem;
+  color: var(--theme-secondary);
+  margin-top: 0.25rem;
+  flex-shrink: 0;
+}
+.list-item-institution-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background-color: #e4e6eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.list-item-institution-icon i {
+  font-size: 1.25rem;
+  color: var(--theme-primary);
+}
+.list-item-content h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #222;
+}
+.list-item-content p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin: 0.25rem 0 0 0;
+}
+.list-item-content a {
+  font-size: 0.85rem;
+  color: var(--theme-secondary);
+  text-decoration: none;
+  font-weight: 500;
+}
+.list-item-content a:hover {
+  text-decoration: underline;
+}
+
+/* Sidebar List (Kontak) */
+.sidebar-list {
+  list-style: none;
+  padding-left: 0;
+}
+.sidebar-list li {
+  display: flex;
+  align-items: flex-start;
+  margin-bottom: 0.9rem;
+  font-size: 0.9rem;
+}
+.sidebar-list li i {
+  width: 20px;
+  margin-right: 0.75rem;
+  color: var(--theme-secondary);
+  font-size: 1rem;
+  text-align: center;
+  margin-top: 0.2rem;
+}
+.sidebar-list li a {
+  color: var(--theme-primary);
+  text-decoration: none;
+  font-weight: 500;
+  cursor: pointer;
+}
+.sidebar-list li a:hover {
+  text-decoration: underline;
+}
+.sidebar-list li span {
+  color: var(--text-primary);
+  word-break: break-word;
+  flex: 1;
+}
+
+/* 9. Styling Tag (Sidebar) */
+.sidebar-tag-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+/* Versi tag keahlian (tanpa ikon) */
+.sidebar-tag-group.expertise {
+  flex-direction: row;
+  flex-wrap: wrap;
+}
+.sidebar-tag-group.expertise .sidebar-tag {
+  background-color: #cce0ff;
+  color: #333;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.3rem 0.8rem;
+  border-radius: 15px;
+  border: none;
+}
+/* Versi tag prodi/jabatan (dengan ikon) */
+.sidebar-tag {
+  background-color: var(--theme-light);
+  border: 1px solid #cce0ff;
+  color: var(--text-primary);
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.5rem 0.8rem;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.sidebar-tag i {
+  color: var(--theme-secondary);
+  font-size: 1rem;
+  width: 20px;
+  text-align: center;
+}
+
+/* 10. Styling HKI & Mata Kuliah */
+.section-title-wrapper {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  /* Wrapper ini menggantikan .card-header, jadi paddingnya diatur */
+  padding: 1.25rem 1.25rem 0 1.25rem;
+}
+.section-title-wrapper .card-title {
+  border-bottom: none; /* Hapus border ganda */
+}
+.card-title.no-border {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.section-link-more {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--theme-primary);
+  text-decoration: none;
+  flex-shrink: 0;
+}
+.hki-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+.hki-item h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.25rem;
+}
+.hki-item p {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-weight: 500;
+  margin: 0;
+}
+
+/* Filter Mata Kuliah */
+.course-filters {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  background-color: #f8f9fa;
+  padding: 1.25rem;
+  border-radius: 8px;
+}
+.filter-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+.filter-group label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+.filter-group select {
+  padding: 0.6rem 0.8rem;
+  border-radius: 6px;
+  border: 1px solid #ddd;
+  background-color: var(--card-bg);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='%23666'%3E%3Cpath fill-rule='evenodd' d='M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z' clip-rule='evenodd' /%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 0.8rem center;
+  background-size: 1.2em;
+  padding-right: 2.5rem;
+}
+
+/* Pesan "Belum ada data" */
+.no-data-message {
+  text-align: center;
+  padding: 1.5rem;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  border: 1px dashed #ddd;
+}
+.no-data-message p {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+/* 11. Footer */
+.footer {
+  background-color: var(--theme-primary);
+  color: #e0e0e0;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 2rem;
+}
+
+/* 12. Desain Responsif (Mobile) */
+@media (max-width: 992px) {
+  .content-layout-grid {
+    grid-template-columns: 1fr; /* Tumpuk kolom */
+  }
+}
+@media (max-width: 768px) {
+  body {
+    font-size: 14px;
+  }
+  .container {
+    padding: 0 0.75rem;
+    margin: 1rem auto;
+  }
+
+  /* Header di mobile */
+  .profile-header-card {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 1.5rem 1rem;
+  }
+  .profile-photo {
+    width: 100px;
+    height: 100px;
+  }
+  .profile-info {
+    text-align: center;
+  }
+  .profile-info h1 {
+    font-size: 1.5rem;
+  }
+  .profile-info .title {
+    font-size: 1rem;
+  }
+  .profile-actions {
+    margin-left: 0;
+    width: 100%;
+    flex-direction: column; /* Tumpuk tombol */
+  }
+  .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Tautan akademik di mobile */
+  .academic-links-card {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+
+  /* Filter di mobile */
+  .course-filters {
+    flex-direction: column;
+  }
+  .filter-group select {
+    width: 100%;
+  }
+
+  /* Tab di mobile (sudah diatur overflow-x) */
+}
+
+/* ============================================= */
+/* GAYA UNTUK CV CETAK (DITAMBAHKAN)        */
+/* ============================================= */
+
+/* 13. CV Print Overlay */
+#cv-print-overlay {
+  display: none; /* Sembunyi secara default */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Latar belakang gelap */
+  z-index: 1000;
+  overflow-y: auto; /* Izinkan scroll jika CV-nya panjang */
+  padding: 2rem;
+}
+
+.cv-container {
+  width: 21cm; /* Ukuran A4 */
+  min-height: 29.7cm; /* Ukuran A4 */
+  margin: 0 auto; /* Tengah di overlay */
+  padding: 2.5cm; /* Margin dokumen */
+  background-color: #ffffff;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+  position: relative;
+  font-size: 11pt;
+}
+
+/* Tombol di overlay */
+.cv-print-button,
+.cv-close-button {
+  position: absolute;
+  top: 1.5cm;
+  padding: 0.6rem 1rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.9rem;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  font-family: "Plus Jakarta Sans", sans-serif;
+  z-index: 1010;
+}
+.cv-print-button {
+  right: 1.5cm;
+  background-color: var(--theme-primary);
+  color: white;
+}
+.cv-print-button:hover {
+  background-color: var(--theme-secondary);
+}
+.cv-close-button {
+  right: calc(1.5cm + 150px); /* Sebelah kiri tombol cetak */
+  background-color: #e4e6eb;
+  color: #333;
+}
+.cv-close-button:hover {
+  background-color: #d8dde1;
+}
+
+/* Header CV */
+.cv-header {
+  text-align: center;
+  border-bottom: 2px solid var(--theme-primary);
+  padding-bottom: 1rem;
+  margin-bottom: 1.5rem;
+}
+.cv-header h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--theme-primary);
+  margin: 0;
+}
+.cv-header p {
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin: 0.25rem 0;
+}
+.cv-contact {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  margin-top: 0.5rem;
+}
+.cv-contact span {
+  margin: 0 0.75rem;
+}
+.cv-contact i {
+  margin-right: 0.3rem;
+}
+
+/* Judul Bagian CV */
+.cv-section h2 {
+  font-size: 1.3rem;
+  font-weight: 600;
+  color: var(--theme-primary);
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 0.25rem;
+  margin-top: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Konten Bagian CV */
+.cv-section p {
+  font-size: 1rem;
+  color: var(--text-primary);
+  margin-bottom: 1rem;
+  text-align: justify;
+  line-height: 1.6;
+}
+
+/* Daftar CV (Pendidikan, Publikasi) */
+.cv-list-item {
+  margin-bottom: 1rem;
+}
+.cv-list-item h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+.cv-list-item .sub-title {
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin: 0.1rem 0;
+}
+.cv-list-item .date,
+.cv-list-item .authors {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--text-secondary);
+}
+
+/* Tag Keahlian CV */
+.tag-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.tag {
+  background-color: #e6f0ff;
+  color: var(--theme-primary);
+  border: 1px solid #cce0ff;
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.25rem 0.75rem;
+  border-radius: 15px;
+}
+
+/* ============================================= */
+/* ATURAN CETAK (@media print)         */
+/* ============================================= */
+
+@media print {
+  /* Sembunyikan semua elemen halaman utama */
+  body > #main-page-content {
+    display: none;
+  }
+
+  /* Tampilkan hanya overlay CV */
+  #cv-print-overlay {
+    display: block;
+    position: static;
+    width: 100%;
+    height: auto;
+    background-color: #ffffff;
+    z-index: auto;
+    overflow-y: visible;
+    padding: 0;
+  }
+
+  /* Atur kontainer CV untuk cetak */
+  .cv-container {
+    margin: 0;
+    padding: 0;
+    box-shadow: none;
+    width: 100%;
+    min-height: auto;
+    border: none;
+    font-size: 10pt; /* Ukuran font standar cetak */
+  }
+
+  /* Sembunyikan tombol cetak/tutup saat mencetak */
+  .cv-print-button,
+  .cv-close-button {
+    display: none;
+  }
+
+  /* Aturan Halaman Cetak */
+  @page {
+    size: A4;
+    margin: 2cm; /* Margin dokumen A4 */
+  }
+
+  /* Pastikan tidak ada page break di dalam item */
+  .cv-section,
+  .cv-list-item {
+    page-break-inside: avoid;
+  }
+  .cv-section h2 {
+    page-break-after: avoid;
+  }
+}

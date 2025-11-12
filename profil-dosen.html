@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profil Dosen - Universitas Royal (Layout Baru)</title>
+
+    <!-- Memuat Font Awesome untuk Ikon -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Memuat Google Font (Plus Jakarta Sans) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tautan ke File CSS Eksternal -->
+    <link rel="stylesheet" href="style _detail_dosen.css" />
+  </head>
+
+  <body>
+    <!-- KONTEN HALAMAN UTAMA (DIBUNGKUS) -->
+    <div id="main-page-content">
+      <!-- Kontainer Utama -->
+      <div class="container">
+        <!-- 1. Header Profil (Kartu Info Utama) -->
+        <header class="profile-header-card card">
+          <img
+            class="profile-photo"
+            src="https://simpeg.universitasroyal.ac.id/images/dosen/acun_(1).jpg"
+            alt="Foto Profil Dosen"
+          />
+
+          <div class="profile-info">
+            <h1>Nasrun Marpaung, M.Kom.</h1>
+            <p class="title">Program Studi Sistem Informasi</p>
+            <p class="affiliation">
+              Universitas Royal | Fakultas Ilmu Komputer
+            </p>
+            <p class="location">Sumatera Utara, Indonesia</p>
+          </div>
+
+          <div class="profile-actions">
+            <a href="#" class="btn btn-secondary">Dosen Tetap</a>
+            <a href="mailto:nasrunmarpaung@royal.ac.id" class="btn btn-primary"
+              ><i class="fa-solid fa-envelope"></i> Kirim Email</a
+            >
+          </div>
+        </header>
+
+        <!-- 2. Tautan Akademik (Kartu Navigasi) -->
+        <nav class="academic-links-card card">
+          <a href="index.html" class="academic-link-item">
+            <i class="fa fa-home"></i>Direktori
+          </a>
+          <a href="https://overtimestudio.my.id" class="academic-link-item">
+            <i class="fa fa-globe"></i> Web Dosen
+          </a>
+          <a
+            href="https://id.linkedin.com/in/nasrun-marpaung-685928293"
+            class="academic-link-item"
+          >
+            <i class="fa-brands fa-linkedin"></i> LinkedIn
+          </a>
+          <a
+            href="https://scholar.google.com/citations?user=2z-l5RAAAAAJ&hl=id&oi=ao"
+            class="academic-link-item"
+          >
+            <i class="fa-brands fa-google-scholar"></i> Google Scholar
+          </a>
+          <a
+            href="https://sinta.kemdiktisaintek.go.id/authors/profile/5999806"
+            class="academic-link-item"
+          >
+            <span class="sinta-icon">S</span> SINTA
+          </a>
+          <a href="#" class="academic-link-item">
+            <span class="scopus-icon">Sc</span> Scopus
+          </a>
+        </nav>
+
+        <!-- 3. Tata Letak Konten (Grid 2 Kolom) -->
+        <main class="content-layout-grid">
+          <!-- Kolom Kiri (Konten Utama) -->
+          <div class="main-content">
+            <!-- Kartu: Tentang -->
+            <div class="card">
+              <div class="card-header">
+                <h2 class="card-title">Tentang</h2>
+              </div>
+              <div class="card-body">
+                <p>
+                  Nasrun Marpaung, M.Kom.: Dedikasi Akademis dalam Dunia Sistem
+                  Informasi Nasrun Marpaung, M.Kom. dikenal sebagai figur
+                  akademisi yang aktif dan berdedikasi di bidang teknologi
+                  informasi, khususnya Sistem Informasi. Beliau merupakan dosen
+                  tetap di Universitas Royal, sebuah institusi pendidikan tinggi
+                  yang berbasis di Kisaran, Sumatera Utara. Mengawali perjalanan
+                  pendidikannya dengan meraih gelar Sarjana Komputer (S.Kom.)
+                  dan kemudian melanjutkan ke jenjang Magister Komputer
+                  (M.Kom.), Nasrun Marpaung kini menyandang jabatan fungsional
+                  akademik Lektor. Jabatan ini mencerminkan pengakuan atas
+                  kontribusi dan pengalaman mengajarnya yang signifikan. Sebagai
+                  pengajar di Jurusan Sistem Informasi, fokus keahlian beliau
+                  meliputi bidang-bidang krusial seperti Web Programming, Web
+                  Design, dan Framework Programming. Pengetahuan dan keahlian
+                  ini tidak hanya dibagikan melalui perkuliahan, tetapi juga
+                  diwujudkan dalam berbagai karya penelitian ilmiah. Nasrun
+                  Marpaung dikenal produktif dalam publikasi ilmiah. Karyanya
+                  banyak diterbitkan dalam jurnal dan prosiding seminar
+                  nasional, dan beberapa di antaranya telah dikutip secara luas,
+                  menunjukkan relevansi penelitiannya di komunitas akademik.
+                  Penelitian yang pernah dilakukannya mencakup topik seperti
+                  penerapan arsitektur Model View Controller (MVC) pada sistem
+                  informasi akademik dan sistem pendukung keputusan.
+                </p>
+              </div>
+            </div>
+
+            <!-- Kartu: Konten Bertab -->
+            <div class="card">
+              <!-- Navigasi Tab -->
+              <nav class="tab-nav">
+                <button class="tab-button active" data-tab="pendidikan">
+                  Pendidikan
+                </button>
+                <button class="tab-button" data-tab="publikasi">
+                  Publikasi
+                </button>
+                <button class="tab-button" data-tab="penelitian">
+                  Penelitian
+                </button>
+                <button class="tab-button" data-tab="pengabdian">
+                  Pengabdian
+                </button>
+                <button class="tab-button" data-tab="pengalaman">
+                  Pengalaman
+                </button>
+              </nav>
+
+              <!-- Kontainer Konten Tab -->
+              <div class="tab-content-container">
+                <!-- Panel Publikasi (Aktif) -->
+                <div class="tab-pane" id="tab-publikasi">
+                  <div class="list-item">
+                    <i class="fa-solid fa-book-open list-item-icon"></i>
+                    <div class="list-item-content">
+                      <h3>
+                        A Novel Algorithm for Sentiment Analysis on Indonesian
+                        Social Media.
+                      </h3>
+                      <p>
+                        Journal of Big Data (2023) | A. Wijaya, B. Santoso, R.
+                        Hidayat
+                      </p>
+                      <a href="#">Lihat Detail</a>
+                    </div>
+                  </div>
+                  <div class="list-item">
+                    <i class="fa-solid fa-book-open list-item-icon"></i>
+                    <div class="list-item-content">
+                      <h3>
+                        Optimizing E-Learning Systems with Data Mining
+                        Techniques.
+                      </h3>
+                      <p>
+                        IEEE Transactions on Learning Technologies (2022) | A.
+                        Wijaya
+                      </p>
+                      <a href="#">Lihat Detail</a>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Panel Pendidikan -->
+                <div class="tab-pane active" id="tab-pendidikan">
+                  <div class="list-item">
+                    <div class="list-item-institution-icon">
+                      <i class="fa-solid fa-building-columns"></i>
+                    </div>
+                    <div class="list-item-content">
+                      <h3>Doctor of Philosophy (Ph.D) in Computer Science</h3>
+                      <p>National University of Singapore (NUS)</p>
+                      <p>2008 - 2012</p>
+                    </div>
+                  </div>
+                  <div class="list-item">
+                    <div class="list-item-institution-icon">
+                      <i class="fa-solid fa-building-columns"></i>
+                    </div>
+                    <div class="list-item-content">
+                      <h3>Magister Teknik Informatika (M.T.)</h3>
+                      <p>Institut Teknologi Bandung (ITB)</p>
+                      <p>2005 - 2007</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Panel Pengabdian (dari Pengabdian) -->
+                <div class="tab-pane" id="tab-pengabdian">
+                  <div class="list-item">
+                    <i class="fa-solid fa-users list-item-icon"></i>
+                    <div class="list-item-content">
+                      <h3>Pelatihan AI untuk Guru SMA di Medan</h3>
+                      <p>Program Pengabdian Masyarakat Universitas Royal</p>
+                      <p>2024</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Panel Penelitian -->
+                <div class="tab-pane" id="tab-penelitian">
+                  <div class="list-item">
+                    <i class="fa-solid fa-flask list-item-icon"></i>
+                    <div class="list-item-content">
+                      <h3>
+                        Pengembangan Model Deep Learning untuk Deteksi Dini
+                        Penyakit
+                      </h3>
+                      <p>
+                        Sumber Dana: Hibah Internal Universitas Royal (2024)
+                      </p>
+                      <p>Peran: Peneliti Utama</p>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Panel Pengalaman (Kosong, bisa ditambahkan) -->
+                <div class="tab-pane" id="tab-pengalaman">
+                  <div class="list-item">
+                    <i class="fa-solid fa-briefcase list-item-icon"></i>
+                    <div class="list-item-content">
+                      <h3>Belum ada data pengalaman</h3>
+                      <p>
+                        Data pengalaman profesional akan ditampilkan di sini.
+                      </p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Kartu: Hak Kekayaan Intelektual -->
+            <div class="card">
+              <div class="card-header section-title-wrapper">
+                <h2 class="card-title no-border">Hak Kekayaan Intelektual</h2>
+                <a href="#" class="section-link-more"
+                  >Kekayaan Intelektual Lainnya
+                  <i class="fa-solid fa-arrow-right"></i
+                ></a>
+              </div>
+              <div class="card-body hki-list">
+                <div class="hki-item">
+                  <h3>
+                    Pemrograman Shader pada Unity 03: Animasi Lanjutan C# dan Cg
+                  </h3>
+                  <p>NASRUN MARPAUNG, M.KOM.</p>
+                </div>
+                <div class="hki-item">
+                  <h3>Java Tutorial 02 : Deskripsi Proyek POS</h3>
+                  <p>NASRUN MARPAUNG, M.KOM.</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Kartu: Mata Kuliah Diampu -->
+            <div class="card">
+              <div class="card-header">
+                <h2 class="card-title">Mata Kuliah Yang Diampu</h2>
+              </div>
+              <div class="card-body">
+                <div class="course-filters">
+                  <div class="filter-group">
+                    <label for="tahun-ajaran">Tahun Ajaran</label>
+                    <select id="tahun-ajaran">
+                      <option value="2025">2025</option>
+                      <option value="2024">2024</option>
+                    </select>
+                  </div>
+                  <div class="filter-group">
+                    <label for="semester">Semester</label>
+                    <select id="semester">
+                      <option value="ganjil">Ganjil</option>
+                      <option value="genap">Genap</option>
+                    </select>
+                  </div>
+                </div>
+                <div class="no-data-message">
+                  <p>Belum ada data yang tersedia</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Kolom Kanan (Sidebar) -->
+          <aside class="sidebar-right">
+            <div class="card">
+              <div class="card-header">
+                <h2 class="card-title">Jabatan</h2>
+              </div>
+              <div class="card-body">
+                <div class="sidebar-tag-group">
+                  <span class="sidebar-tag"
+                    ><i class="fa-solid fa-user-tie"></i> Lektor III/d | Penata
+                    TK 1</span
+                  >
+                </div>
+              </div>
+            </div>
+            <!-- Kartu: Informasi Kontak -->
+            <div class="card">
+              <div class="card-header">
+                <h2 class="card-title">Informasi Kontak</h2>
+              </div>
+              <div class="card-body">
+                <ul class="sidebar-list">
+                  <li>
+                    <i class="fa-solid fa-envelope"></i>
+                    <span>
+                      nasrunmarpaung@royal.ac.id<br />
+                      nasrunmarpaung@gmail.com
+                    </span>
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-map-marker-alt"></i>
+                    <span
+                      >Fakultas Ilmu Komputer dan Teknologi Informasi, Jln.
+                      Universitas no. 9, Universitas Royal</span
+                    >
+                  </li>
+                  <li>
+                    <i class="fa-solid fa-download"></i>
+                    <!-- DIUBAH: Menggunakan javascript:void(0) dan onclick -->
+                    <a href="javascript:void(0);" onclick="printCV()"
+                      >Curriculum Vitae</a
+                    >
+                  </li>
+                </ul>
+              </div>
+            </div>
+
+            <!-- Kartu: Bidang Keahlian -->
+            <div class="card">
+              <div class="card-header">
+                <h2 class="card-title">Bidang Keahlian</h2>
+              </div>
+              <div class="card-body">
+                <div class="sidebar-tag-group expertise">
+                  <span class="sidebar-tag">Sofware Enggineering</span>
+                  <span class="sidebar-tag">Web Development</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Kartu: Program Studi -->
+            <div class="card">
+              <div class="card-header">
+                <h2 class="card-title">Program Studi</h2>
+              </div>
+              <div class="card-body">
+                <div class="sidebar-tag-group">
+                  <span class="sidebar-tag"
+                    ><i class="fa-solid fa-building-columns"></i> S1 Ilmu
+                    Komputer</span
+                  >
+                  <span class="sidebar-tag"
+                    ><i class="fa-solid fa-building-columns"></i> S2 Teknik
+                    Informatika</span
+                  >
+                  <span class="sidebar-tag"
+                    ><i class="fa-solid fa-flask"></i> Lab Visi Komputer</span
+                  >
+                </div>
+              </div>
+            </div>
+
+            <!-- Kartu: Jabatan -->
+          </aside>
+        </main>
+      </div>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <p>&copy; 2025 Universitas Royal. Seluruh hak cipta dilindungi.</p>
+      </footer>
+    </div>
+    <!-- AKHIR KONTEN HALAMAN UTAMA -->
+
+    <!-- ============================================= -->
+    <!--      KONTEN CV UNTUK DICETAK (TERSEMBUNYI)    -->
+    <!-- ============================================= -->
+    <div id="cv-print-overlay">
+      <div class="cv-container">
+        <button class="cv-print-button" onclick="window.print()">
+          <i class="fa-solid fa-print"></i> Cetak / Simpan PDF
+        </button>
+        <button class="cv-close-button" onclick="closePrintCV()">
+          <i class="fa-solid fa-times"></i> Tutup
+        </button>
+
+        <header class="cv-header">
+          <!-- Data diambil dari Halaman Utama -->
+          <h1>Nasrun Marpaung, M.Kom.</h1>
+          <p>Program Studi Sistem Informasi</p>
+          <div class="cv-contact">
+            <span
+              ><i class="fa-solid fa-envelope"></i> adiwijaya@royal.ac.id</span
+            >
+            |
+            <span
+              ><i class="fa-solid fa-map-marker-alt"></i> Medan, Sumatera Utara,
+              Indonesia</span
+            >
+          </div>
+        </header>
+
+        <section class="cv-section" id="cv-tentang">
+          <h2>Ringkasan Profesional</h2>
+          <!-- Data diambil dari Halaman Utama -->
+          <p>
+            Nasrun Marpaung, M.Kom.: Dedikasi Akademis dalam Dunia Sistem
+            Informasi Nasrun Marpaung, M.Kom. dikenal sebagai figur akademisi
+            yang aktif dan berdedikasi di bidang teknologi informasi, khususnya
+            Sistem Informasi. Beliau merupakan dosen tetap di Universitas Royal,
+            sebuah institusi pendidikan tinggi yang berbasis di Kisaran,
+            Sumatera Utara. Mengawali perjalanan pendidikannya dengan meraih
+            gelar Sarjana Komputer (S.Kom.) dan kemudian melanjutkan ke jenjang
+            Magister Komputer (M.Kom.), Nasrun Marpaung kini menyandang jabatan
+            fungsional akademik Lektor. Jabatan ini mencerminkan pengakuan atas
+            kontribusi dan pengalaman mengajarnya yang signifikan. Sebagai
+            pengajar di Jurusan Sistem Informasi, fokus keahlian beliau meliputi
+            bidang-bidang krusial seperti Web Programming, Web Design, dan
+            Framework Programming. Pengetahuan dan keahlian ini tidak hanya
+            dibagikan melalui perkuliahan, tetapi juga diwujudkan dalam berbagai
+            karya penelitian ilmiah. Nasrun Marpaung dikenal produktif dalam
+            publikasi ilmiah. Karyanya banyak diterbitkan dalam jurnal dan
+            prosiding seminar nasional, dan beberapa di antaranya telah dikutip
+            secara luas, menunjukkan relevansi penelitiannya di komunitas
+            akademik. Penelitian yang pernah dilakukannya mencakup topik seperti
+            penerapan arsitektur Model View Controller (MVC) pada sistem
+            informasi akademik dan sistem pendukung keputusan.
+          </p>
+        </section>
+
+        <section class="cv-section" id="cv-pendidikan">
+          <h2>Pendidikan</h2>
+          <!-- Data diambil dari Halaman Utama -->
+          <div class="cv-list-item">
+            <h3>Doctor of Philosophy (Ph.D) in Computer Science</h3>
+            <p class="sub-title">National University of Singapore (NUS)</p>
+            <p class="date">2008 - 2012</p>
+          </div>
+          <div class="cv-list-item">
+            <h3>Magister Teknik Informatika (M.T.)</h3>
+            <p class="sub-title">Institut Teknologi Bandung (ITB)</p>
+            <p class="date">2005 - 2007</p>
+          </div>
+        </section>
+
+        <section class="cv-section" id="cv-publikasi">
+          <h2>Publikasi Terpilih</h2>
+          <!-- Data diambil dari Halaman Utama -->
+          <div class="cv-list-item">
+            <h3>
+              A Novel Algorithm for Sentiment Analysis on Indonesian Social
+              Media.
+            </h3>
+            <p class="sub-title">Journal of Big Data (2023)</p>
+            <p class="authors">Authors: A. Wijaya, B. Santoso, R. Hidayat</p>
+          </div>
+          <div class="cv-list-item">
+            <h3>Optimizing E-Learning Systems with Data Mining Techniques.</h3>
+            <p class="sub-title">
+              IEEE Transactions on Learning Technologies (2022)
+            </p>
+            <p class="authors">Authors: A. Wijaya</p>
+          </div>
+        </section>
+
+        <section class="cv-section" id="cv-hki">
+          <h2>Hak Kekayaan Intelektual</h2>
+          <!-- Data diambil dari Halaman Utama -->
+          <div class="cv-list-item">
+            <h3>
+              Pemrograman Shader pada Unity 03: Animasi Lanjutan C# dan Cg
+            </h3>
+            <p class="sub-title">NASRUN MARPAUNG, M.KOM.</p>
+          </div>
+          <div class="cv-list-item">
+            <h3>Java Tutorial 02 : Deskripsi Proyek POS</h3>
+            <p class="sub-title">NASRUN MARPAUNG, M.KOM.</p>
+          </div>
+        </section>
+
+        <section class="cv-section" id="cv-keahlian">
+          <h2>Bidang Keahlian</h2>
+          <!-- Data diambil dari Halaman Utama -->
+          <div class="tag-group">
+            <span class="tag">Grafis Komputer</span>
+            <span class="tag">Developmen Game</span>
+          </div>
+        </section>
+
+        <section class="cv-section" id="cv-jabatan">
+          <h2>Jabatan & Pengabdian</h2>
+          <!-- Data diambil dari Halaman Utama -->
+          <div class="cv-list-item">
+            <h3>Lektor</h3>
+            <p class="sub-title">Universitas Royal</p>
+          </div>
+          <div class="cv-list-item">
+            <h3>Pelatihan AI untuk Guru SMA di Medan</h3>
+            <p class="sub-title">
+              Program Pengabdian Masyarakat Universitas Royal (2024)
+            </p>
+          </div>
+        </section>
+      </div>
+    </div>
+
+    <!-- Tautan ke File JavaScript Eksternal -->
+    <script defer>
+      // script.js
+      // File ini untuk JavaScript kustom.
+
+      document.addEventListener("DOMContentLoaded", function () {
+        // Fungsionalitas untuk Sistem Tab
+        const tabContainer = document.querySelector(".tab-nav");
+
+        if (tabContainer) {
+          const tabButtons = tabContainer.querySelectorAll(".tab-button");
+
+          tabContainer.addEventListener("click", function (event) {
+            const clickedTab = event.target.closest(".tab-button");
+
+            // Jika yang diklik bukan tombol tab, abaikan
+            if (!clickedTab) return;
+
+            event.preventDefault();
+
+            // 1. Dapatkan target
+            const targetTabId = clickedTab.dataset.tab; // e.g., "publikasi"
+            const targetPane = document.getElementById("tab-" + targetTabId);
+
+            // 2. Hapus 'active' dari semua tombol
+            tabButtons.forEach((button) => {
+              button.classList.remove("active");
+            });
+
+            // 3. Tambahkan 'active' ke tombol yang diklik
+            clickedTab.classList.add("active");
+
+            // 4. Sembunyikan semua panel
+            const tabPanes = clickedTab
+              .closest(".card")
+              .querySelectorAll(".tab-pane");
+            tabPanes.forEach((pane) => {
+              pane.classList.remove("active");
+            });
+
+            // 5. Tampilkan panel yang dituju
+            if (targetPane) {
+              targetPane.classList.add("active");
+            }
+          });
+        }
+
+        // Fungsionalitas (placeholder) untuk Filter Mata Kuliah
+        const tahunSelect = document.getElementById("tahun-ajaran");
+        const semesterSelect = document.getElementById("semester");
+        const noDataMessage = document.querySelector(".no-data-message");
+
+        function filterMataKuliah() {
+          if (tahunSelect && semesterSelect) {
+            const tahun = tahunSelect.value;
+            const semester = semesterSelect.value;
+
+            console.log(`Memfilter mata kuliah untuk: ${tahun} - ${semester}`);
+
+            // Logika untuk menampilkan data bisa ditambahkan di sini.
+            // Untuk saat ini, kita hanya tampilkan pesan "Belum ada data".
+            if (noDataMessage) {
+              noDataMessage.style.display = "block";
+            }
+          }
+        }
+
+        if (tahunSelect) {
+          tahunSelect.addEventListener("change", filterMataKuliah);
+        }
+        if (semesterSelect) {
+          semesterSelect.addEventListener("change", filterMataKuliah);
+        }
+      });
+
+      // === FUNGSI BARU UNTUK CETAK CV ===
+
+      // Fungsi untuk menampilkan overlay dan memicu cetak
+      function printCV() {
+        const overlay = document.getElementById("cv-print-overlay");
+        const mainContent = document.getElementById("main-page-content");
+
+        if (overlay && mainContent) {
+          // Tampilkan overlay CV, sembunyikan konten utama
+          mainContent.style.display = "none";
+          overlay.style.display = "block";
+
+          // Beri browser waktu sejenak untuk me-render CSS overlay
+          // sebelum memanggil window.print()
+          setTimeout(() => {
+            window.print(); // Panggil dialog cetak
+          }, 200);
+        }
+      }
+
+      // Fungsi untuk menutup overlay dan mengembalikan tampilan
+      function closePrintCV() {
+        const overlay = document.getElementById("cv-print-overlay");
+        const mainContent = document.getElementById("main-page-content");
+
+        if (overlay && mainContent) {
+          // Sembunyikan overlay CV, tampilkan kembali konten utama
+          overlay.style.display = "none";
+          mainContent.style.display = "block";
+        }
+      }
+
+      // Event listener untuk mendeteksi saat dialog cetak ditutup
+      // (baik 'print' atau 'cancel')
+      window.onafterprint = function () {
+        // Kembalikan tampilan setelah selesai cetak/simpan PDF
+        closePrintCV();
+      };
+
+      // Tambahan: Jika pengguna menekan 'Escape' saat overlay CV terbuka
+      document.addEventListener("keydown", function (event) {
+        const overlay = document.getElementById("cv-print-overlay");
+        if (event.key === "Escape" && overlay.style.display === "block") {
+          closePrintCV();
+        }
+      });
+    </script>
+  </body>
+</html>

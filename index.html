@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Staf Pengajar - Fakultas Ilmu Komputer Universitas Royal</title>
+
+    <!-- Ikon Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    />
+
+    <!-- Google Font -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet Utama -->
+    <link rel="stylesheet" href="style_home_dosen.css" />
+  </head>
+  <body>
+    <!-- Kontainer Utama -->
+    <div class="container">
+      <!-- Judul Halaman -->
+      <section class="page-header">
+        <h1>Direktori Dosen</h1>
+        <p>Universitas Royal</p>
+      </section>
+
+      <!-- Toolbar: Filter & View Toggle -->
+      <section class="dosen-toolbar">
+        <!-- Filter Section -->
+        <div class="dosen-filters">
+          <div class="filter-search">
+            <i class="fa-solid fa-search"></i>
+            <input
+              type="text"
+              id="search-dosen"
+              placeholder="Cari nama dosen..."
+            />
+          </div>
+          <div class="filter-dropdowns">
+            <select id="filter-prodi">
+              <option value="">Semua Program Studi</option>
+              <option value="Sistem Informasi">Sistem Informasi</option>
+              <option value="Sistem Komputer">Sistem Komputer</option>
+              <option value="Rekayasa Perangkat Lunak">Rekayasa Perangkat Lunak</option>
+                S2 Teknik Informatika
+              </option>
+            </select>
+            <select id="filter-jabatan">
+              <option value="">Semua Jabatan</option>
+              <option value="Lektor">Lektor</option>
+              <option value="Lektor Kepala">Lektor Kepala</option>
+              <option value="Asisten Ahli">Asisten Ahli</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- View Toggle Buttons -->
+        <div class="view-toggles">
+          <button id="btn-grid" class="active" title="Tampilan Grid">
+            <i class="fa-solid fa-border-all"></i>
+          </button>
+          <button id="btn-list" title="Tampilan List">
+            <i class="fa-solid fa-list"></i>
+          </button>
+        </div>
+      </section>
+
+      <!-- Grid Daftar Dosen -->
+      <main class="dosen-grid" id="dosen-grid">
+        <!-- Card 1 (Foto 300x300) -->
+        <a href="profil-dosen.html" class="dosen-card">
+          <div class="dosen-card-img-wrapper">
+            <img
+              class="dosen-card-photo"
+              src="https://simpeg.universitasroyal.ac.id/images/dosen/acun_(1).jpg"
+              alt="Foto Nasrun"
+            />
+          </div>
+          <div class="dosen-card-info">
+            <h3 class="dosen-card-nama">Nasrun Marpaung, M.Kom.</h3>
+            <p class="dosen-card-jabatan">Lektor III/d | Penata TK 1</p>
+            <p class="dosen-card-prodi">Prodi Sistem Informasi</p>
+            <div class="dosen-card-tags">
+              <span class="tag">Software Engineering</span>
+              <span class="tag">Web Development</span>
+            </div>
+          </div>
+          <div class="dosen-card-link">
+            Lihat Detail <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+
+        <!-- Card 2 (Foto 300x300) -->
+        <a href="#" class="dosen-card">
+          <div class="dosen-card-img-wrapper">
+            <img
+              class="dosen-card-photo"
+              src="https://simpeg.universitasroyal.ac.id/images/dosen/1_Vk_Blue1.jpg"
+              alt="Foto Budi"
+            />
+          </div>
+          <div class="dosen-card-info">
+            <h3 class="dosen-card-nama">Abdul Karim Syahputra,M.Kom</h3>
+            <p class="dosen-card-jabatan">Lektor III/</p>
+            <p class="dosen-card-prodi">Prodi Sistem Komputer</p>
+            <div class="dosen-card-tags">
+              <span class="tag">Database System</span>
+              <span class="tag">Desktop Programming</span>
+            </div>
+          </div>
+          <div class="dosen-card-link">
+            Lihat Detail <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+
+        <!-- Card 3 (Foto 300x300) -->
+        <a href="#" class="dosen-card">
+          <div class="dosen-card-img-wrapper">
+            <img
+              class="dosen-card-photo"
+              src="https://simpeg.universitasroyal.ac.id/images/dosen/Adi_Prijuna_Lubis_3x4.jpg"
+              alt="Foto Rina"
+            />
+          </div>
+          <div class="dosen-card-info">
+            <h3 class="dosen-card-nama">Adi Prijuna Lubis, M.Kom</h3>
+            <p class="dosen-card-jabatan">Lektor III/d</p>
+            <p class="dosen-card-prodi">Prodi Sistem Informasi</p>
+            <div class="dosen-card-tags">
+              <span class="tag">Big Data</span>
+            </div>
+          </div>
+          <div class="dosen-card-link">
+            Lihat Detail <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+
+        <!-- Card 4 (Foto 300x300) -->
+        <a href="#" class="dosen-card">
+          <div class="dosen-card-img-wrapper">
+            <img
+              class="dosen-card-photo"
+              src="https://simpeg.universitasroyal.ac.id/images/dosen/Rolly_Yesputra.jpg"
+              alt="Foto Ahmad"
+            />
+          </div>
+          <div class="dosen-card-info">
+            <h3 class="dosen-card-nama">Rolly Yesputra, M.Kom</h3>
+            <p class="dosen-card-jabatan">Lektor III/d</p>
+            <p class="dosen-card-prodi">Prodi Sistem Komputer</p>
+            <div class="dosen-card-tags">
+              <span class="tag">Web Development</span>
+              <span class="tag">Software Engineering</span>
+            </div>
+          </div>
+          <div class="dosen-card-link">
+            Lihat Detail <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+
+        <!-- Card 5 (Foto 300x300) -->
+        <a href="#" class="dosen-card">
+          <div class="dosen-card-img-wrapper">
+            <img
+              class="dosen-card-photo"
+              src="https://simpeg.universitasroyal.ac.id/images/dosen/3x4_merah.jpg"
+              alt="Foto Dosen"
+            />
+          </div>
+          <div class="dosen-card-info">
+            <h3 class="dosen-card-nama">Amelia, M.Kom.</h3>
+            <p class="dosen-card-jabatan">Asisten Ahli</p>
+            <p class="dosen-card-prodi">Sistem Informasi</p>
+            <div class="dosen-card-tags">
+              <span class="tag">Data Mining</span>
+              <span class="tag">Sistem Pendukung Keputusan</span>
+            </div>
+          </div>
+          <div class="dosen-card-link">
+            Lihat Detail <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+        <!-- Card 5 (Foto 300x300) -->
+        <a href="#" class="dosen-card">
+          <div class="dosen-card-img-wrapper">
+            <img
+              class="dosen-card-photo"
+              src="https://simpeg.universitasroyal.ac.id/images/dosen/Riky_copy1.jpg"
+              alt="Foto Dosen"
+            />
+          </div>
+          <div class="dosen-card-info">
+            <h3 class="dosen-card-nama">Riki Andri Yusda M.Kom.</h3>
+            <p class="dosen-card-jabatan">Lektor</p>
+            <p class="dosen-card-prodi">Prodi Rekayasa Perangkat Lunak</p>
+            <div class="dosen-card-tags">
+              <span class="tag">Jaringan</span>
+            </div>
+          </div>
+          <div class="dosen-card-link">
+            Lihat Detail <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+        <!-- Card 5 (Foto 300x300) -->
+        <a href="#" class="dosen-card">
+          <div class="dosen-card-img-wrapper">
+            <img
+              class="dosen-card-photo"
+              src="https://simpeg.universitasroyal.ac.id/images/dosen/FOTO.jpg"
+              alt="Foto Dosen"
+            />
+          </div>
+          <div class="dosen-card-info">
+            <h3 class="dosen-card-nama">Zulkarnain Sirait, M.Pd.</h3>
+            <p class="dosen-card-jabatan">Lektor III/d</p>
+            <p class="dosen-card-prodi">Prodi Sistem Infromasi</p>
+            <div class="dosen-card-tags">
+              <span class="tag">Metode Pengajaran dan Bahasa</span>
+            </div>
+          </div>
+          <div class="dosen-card-link">
+            Lihat Detail <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+        <!-- Card 5 (Foto 300x300) -->
+        <a href="#" class="dosen-card">
+          <div class="dosen-card-img-wrapper">
+            <img
+              class="dosen-card-photo"
+              src="https://simpeg.universitasroyal.ac.id/images/dosen/3_copy_copy311.jpg"
+              alt="Foto Dosen"
+            />
+          </div>
+          <div class="dosen-card-info">
+            <h3 class="dosen-card-nama">Raja Tama Andriagus, M.Kom.</h3>
+            <p class="dosen-card-jabatan">Lektor</p>
+            <p class="dosen-card-prodi">Prodi Sistem Infromasi</p>
+            <div class="dosen-card-tags">
+              <span class="tag">Pemrograman</span>
+            </div>
+          </div>
+          <div class="dosen-card-link">
+            Lihat Detail <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+        <!-- Card 5 (Foto 300x300) -->
+        <a href="#" class="dosen-card">
+          <div class="dosen-card-img-wrapper">
+            <img
+              class="dosen-card-photo"
+              src="https://simpeg.universitasroyal.ac.id/images/dosen/4x6_warna.jpg"
+              alt="Foto Dosen"
+            />
+          </div>
+          <div class="dosen-card-info">
+            <h3 class="dosen-card-nama">Andri Nata, M.Kom.</h3>
+            <p class="dosen-card-jabatan">Lektor</p>
+            <p class="dosen-card-prodi">Sistem Informasi</p>
+            <div class="dosen-card-tags">
+              <span class="tag">Data Mining</span>
+              <span class="tag">Network Security</span>
+            </div>
+          </div>
+          <div class="dosen-card-link">
+            Lihat Detail <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+        <!-- Card 5 (Foto 300x300) -->
+        <a href="#" class="dosen-card">
+          <div class="dosen-card-img-wrapper">
+            <img
+              class="dosen-card-photo"
+              src="https://simpeg.universitasroyal.ac.id/images/dosen/WhatsApp_Image_2024-11-12_at_10_20_33_feecb6bc1.jpg"
+              alt="Foto Dosen"
+            />
+          </div>
+          <div class="dosen-card-info">
+            <h3 class="dosen-card-nama">Herman Saputra, M.Kom.</h3>
+            <p class="dosen-card-jabatan">Lektor III/d</p>
+            <p class="dosen-card-prodi">Prodi Sistem Komputer</p>
+            <div class="dosen-card-tags">
+              <span class="tag">Jaringan</span>
+              <span class="tag">Pemrograman Dekstop</span>
+            </div>
+          </div>
+          <div class="dosen-card-link">
+            Lihat Detail <i class="fa-solid fa-arrow-right"></i>
+          </div>
+        </a>
+
+        <!-- Pesan No Results -->
+        <div id="no-results" class="no-results-message">
+          <p>Dosen tidak ditemukan.</p>
+        </div>
+      </main>
+    </div>
+
+    <!-- Footer -->
+    <!-- <footer class="footer">
+      <p>&copy; 2025 Universitas Royal. Seluruh hak cipta dilindungi.</p>
+    </footer> -->
+
+    <!-- Script Wajib -->
+    <script defer>
+      document.addEventListener("DOMContentLoaded", function () {
+        /* --- BAGIAN 1: FILTER --- */
+        const searchInput = document.getElementById("search-dosen");
+        const prodiSelect = document.getElementById("filter-prodi");
+        const jabatanSelect = document.getElementById("filter-jabatan");
+
+        const dosenGrid = document.getElementById("dosen-grid");
+        const allDosenCards = Array.from(
+          dosenGrid.getElementsByClassName("dosen-card")
+        );
+        const noResultsMessage = document.getElementById("no-results");
+
+        function filterDosen() {
+          const searchTerm = searchInput.value.toLowerCase();
+          const prodiTerm = prodiSelect.value.toLowerCase();
+          const jabatanTerm = jabatanSelect.value.toLowerCase();
+          let visibleCardCount = 0;
+
+          allDosenCards.forEach((card) => {
+            const nama = card
+              .querySelector(".dosen-card-nama")
+              .textContent.toLowerCase();
+            // Pastikan elemen ada sebelum mengambil textContent
+            const jabatanEl = card.querySelector(".dosen-card-jabatan");
+            const prodiEl = card.querySelector(".dosen-card-prodi");
+
+            const jabatan = jabatanEl
+              ? jabatanEl.textContent.toLowerCase()
+              : "";
+            const prodi = prodiEl ? prodiEl.textContent.toLowerCase() : "";
+
+            const matchesSearch = nama.includes(searchTerm);
+            const matchesProdi = prodiTerm === "" || prodi.includes(prodiTerm);
+            const matchesJabatan =
+              jabatanTerm === "" || jabatan.includes(jabatanTerm);
+
+            // Gunakan style.display = "" untuk reset ke default CSS
+            if (matchesSearch && matchesProdi && matchesJabatan) {
+              card.style.display = "";
+              visibleCardCount++;
+            } else {
+              card.style.display = "none";
+            }
+          });
+
+          // Tampilkan/sembunyikan pesan no-results
+          if (noResultsMessage) {
+            noResultsMessage.style.display =
+              visibleCardCount === 0 ? "block" : "none";
+          }
+        }
+
+        // Tambahkan listener ke filter
+        if (searchInput) searchInput.addEventListener("keyup", filterDosen);
+        if (prodiSelect) prodiSelect.addEventListener("change", filterDosen);
+        if (jabatanSelect)
+          jabatanSelect.addEventListener("change", filterDosen);
+
+        /* --- BAGIAN 2: TOGGLE VIEW GRID/LIST --- */
+        const btnGrid = document.getElementById("btn-grid");
+        const btnList = document.getElementById("btn-list");
+
+        if (btnGrid && btnList && dosenGrid) {
+          // Fungsi Pindah ke List View
+          btnList.addEventListener("click", function () {
+            dosenGrid.classList.add("list-view");
+            btnList.classList.add("active");
+            btnGrid.classList.remove("active");
+          });
+
+          // Fungsi Pindah ke Grid View
+          btnGrid.addEventListener("click", function () {
+            dosenGrid.classList.remove("list-view");
+            btnGrid.classList.add("active");
+            btnList.classList.remove("active");
+          });
+        }
+      });
+    </script>
+  </body>
+</html>
